@@ -19,7 +19,8 @@ Exercicio de um curso, desenvolvido de forma incremental para estudo e revisao.
 - [x] **Checkpoint 2 — Entidades e tabelas**: `Beneficiario` (concreta) e `Documento` com
   relacionamento 1:N unidirecional, cascata e `orphanRemoval`; enum `TipoDocumento`; datas
   por auditoria do Spring Data; migracao `V1` do Flyway. 8 testes (4 contra o PostgreSQL).
-- [ ] **Checkpoint 3**: repositorios (Spring Data).
+- [x] **Checkpoint 3 — Repositorio**: `BeneficiarioRepository` (Spring Data) com consulta dos
+  documentos por id do beneficiario. Listagem sem carregar documentos (lazy). 5 testes.
 - [ ] **Checkpoint 4**: service, transacoes e cascata.
 - [ ] **Checkpoint 5**: controller, DTOs e validacao.
 - [ ] **Checkpoint 6**: tratamento de erros com `ProblemDetail`.
