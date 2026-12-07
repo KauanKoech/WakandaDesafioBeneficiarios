@@ -21,7 +21,9 @@ Exercicio de um curso, desenvolvido de forma incremental para estudo e revisao.
   por auditoria do Spring Data; migracao `V1` do Flyway. 8 testes (4 contra o PostgreSQL).
 - [x] **Checkpoint 3 — Repositorio**: `BeneficiarioRepository` (Spring Data) com consulta dos
   documentos por id do beneficiario. Listagem sem carregar documentos (lazy). 5 testes.
-- [ ] **Checkpoint 4**: service, transacoes e cascata.
+- [x] **Checkpoint 4 — Service**: `BeneficiarioService` com `@Transactional`,
+  `BeneficiarioNaoEncontradoException` e records de entrada da camada `application`.
+  7 testes (4 com Mockito e 3 de integracao contra o PostgreSQL).
 - [ ] **Checkpoint 5**: controller, DTOs e validacao.
 - [ ] **Checkpoint 6**: tratamento de erros com `ProblemDetail`.
 - [ ] **Checkpoint 7**: Swagger e README final.
