@@ -16,8 +16,10 @@ Exercicio de um curso, desenvolvido de forma incremental para estudo e revisao.
 
 - [x] **Checkpoint 1 — Projeto**: Spring Boot 4.1.3, Java 21, Maven, PostgreSQL em
   Docker e Flyway configurados.
-- [ ] **Checkpoint 2**: entidades `Beneficiario` e `Documento` (JPA, relacionamento 1:N).
-- [ ] **Checkpoint 3**: repositorios (Spring Data) e migracao Flyway.
+- [x] **Checkpoint 2 — Entidades e tabelas**: `Beneficiario` (concreta) e `Documento` com
+  relacionamento 1:N unidirecional, cascata e `orphanRemoval`; enum `TipoDocumento`; datas
+  por auditoria do Spring Data; migracao `V1` do Flyway. 8 testes (4 contra o PostgreSQL).
+- [ ] **Checkpoint 3**: repositorios (Spring Data).
 - [ ] **Checkpoint 4**: service, transacoes e cascata.
 - [ ] **Checkpoint 5**: controller, DTOs e validacao.
 - [ ] **Checkpoint 6**: tratamento de erros com `ProblemDetail`.
